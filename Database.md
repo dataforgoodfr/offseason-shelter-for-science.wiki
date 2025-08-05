@@ -110,10 +110,10 @@ ADD DOCS
 | id | Auto-incremented identifier of the organization. | ✅ | |
 | dg_id | ADD DOCS FOR COLUMN. | | |
 | dg_name | ADD DOCS FOR COLUMN. | | |
-| dg_title | Description of the resource in [data.gov](https://data.gov/). | | |
-| dg_created | Date and time when the organization was created in [data.gov](https://data.gov/). | | |
-| created_at | Date and time when the organization was created in the table. | | |
-| updated_at | Date and time when the organization was updated for the last time in the table. | | |
+| dg_title | ADD DOCS FOR COLUMN. | | |
+| dg_created | Date and time when the dataset was created in [data.gov](https://data.gov/). | | |
+| created_at | Date and time when the dataset was created in the table. | | |
+| updated_at | Date and time when the dataset was updated for the last time in the table. | | |
 
 ## `datasets_json`
 
@@ -144,7 +144,7 @@ ADD DOCS
 | id | Auto-incremented identifier of the organization. | ✅ | |
 | dg_id | ADD DOCS FOR COLUMN. | | |
 | dg_name | ADD DOCS FOR COLUMN. | | |
-| dg_title | Description of the resource in [data.gov](https://data.gov/). | | |
+| dg_title | ADD DOCS FOR COLUMN. | | |
 | dg_created | Date and time when the organization was created in [data.gov](https://data.gov/). | | |
 | created_at | Date and time when the organization was created in the table. | | |
 | updated_at | Date and time when the organization was updated for the last time in the table. | | |
@@ -153,7 +153,7 @@ ADD DOCS
 
 **Description**
 
-A resource is contained in a dataset and holds its data itself. It can be of various formats such as CSV or Excel spreadsheet, XML file, PDF document, image file, linked data in RDF format or even a page that is elsewhere on the web. When a resource is a file to be rescued, it is also an asset.
+A resource is contained in a [dataset](https://github.com/dataforgoodfr/offseason-shelter-for-science/wiki/Database#datasets) and holds its data itself. It can be of various formats such as CSV or Excel spreadsheet, XML file, PDF document, image file, linked data in RDF format or even a page that is elsewhere on the web. When a resource is a file to be rescued, it is also an [asset](https://github.com/dataforgoodfr/offseason-shelter-for-science/wiki/Database#assets).
 
 **Columns**
 
