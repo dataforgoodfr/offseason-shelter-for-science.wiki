@@ -1,3 +1,7 @@
+# Description
+
+WIP
+
 # Schéma relationnel
 
 Pour alléger la lisibilité du schéma, seuls les champs qui caractérisent les entités sont présents.
@@ -8,12 +12,56 @@ Pour alléger la lisibilité du schéma, seuls les champs qui caractérisent les
 
 # Tables
 
-- asset_kinds
-- asset_resource
-- assets
-- dataset_rankings
-- dataset_ranks
-- datasets
-- datasets_json
-- organizations
-- resources
+## `asset_kinds`
+
+**Description**
+
+**Champs**
+
+## `asset_resource`
+
+**Description**
+
+**Champs**
+
+## `assets`
+
+**Description**
+
+**Champs**
+
+## `dataset_rankings`
+
+**Description**
+
+**Champs**
+
+## `dataset_ranks`
+
+**Description**
+
+**Champs**
+
+## `datasets`
+
+**Description**
+
+**Champs**
+
+## `datasets_json`
+
+**Description**
+
+**Champs**
+
+## `organizations`
+
+**Description**
+
+**Champs**
+
+## `resources`
+
+**Description**
+
+**Champs**
