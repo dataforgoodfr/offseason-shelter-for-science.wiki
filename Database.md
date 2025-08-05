@@ -2,9 +2,9 @@
 
 WIP
 
-# Schéma relationnel
+# Data model
 
-Pour alléger la lisibilité du schéma, seuls les champs qui caractérisent les entités sont présents.
+For readability purpose, only the columns that define the entities can be found below in the model.
 
 <br>
 <img width="918" height="673" alt="rescue_db_entity_relationships_diagram" src="https://github.com/user-attachments/assets/315de40d-b04d-479b-9dff-5cc4f31dde4a" />
@@ -16,52 +16,52 @@ Pour alléger la lisibilité du schéma, seuls les champs qui caractérisent les
 
 **Description**
 
-**Champs**
+**Columns**
 
 ## `asset_resource`
 
 **Description**
 
-**Champs**
+**Columns**
 
 ## `assets`
 
 **Description**
 
-**Champs**
+**Columns**
 
 ## `dataset_rankings`
 
 **Description**
 
-**Champs**
+**Columns**
 
 ## `dataset_ranks`
 
 **Description**
 
-**Champs**
+**Columns**
 
 ## `datasets`
 
 **Description**
 
-**Champs**
+**Columns**
 
 ## `datasets_json`
 
 **Description**
 
-**Champs**
+**Columns**
 
 ## `organizations`
 
 **Description**
 
-**Champs**
+**Columns**
 
 ## `resources`
 
 **Description**
 
-**Champs**
+**Columns**
