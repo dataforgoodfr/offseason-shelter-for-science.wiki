@@ -16,7 +16,7 @@ For readability purpose, only the columns that define the entities can be found 
 
 **Description**
 
-An asset kind is the extension of the file (aka. asset) that contains the data we want to rescue. For example, it can be either `txt` or `csv`.
+An asset kind is the extension of the file (aka. [asset](https://github.com/dataforgoodfr/offseason-shelter-for-science/wiki/Database#assets)). For example, it can be either `txt` or `csv`.
 
 **Columns**
 
@@ -43,11 +43,23 @@ This is an intermediary table that represents the many-to-many relationship betw
 | created_at | Date and time when the asset-resource relationship was created in the table. | | |
 | updated_at | Date and time when the asset-resource relationship was updated for the last time in the table. | | |
 
-## `assets`
+## `assets` 
 
 **Description**
 
+An asset is a file we want to rescue, it is included in a [dataset](https://github.com/dataforgoodfr/offseason-shelter-for-science/wiki/Database#datasets) and reachable through one or several [resources](https://github.com/dataforgoodfr/offseason-shelter-for-science/wiki/Database#resources). It is located at an URL, it can be either core data, sample or documentation and must be downloadable. 
+
 **Columns**
+
+| Name | Description | PK | Nullable |
+| ---- | ----------- | -- | -------- |
+| id | Auto-incremented identifier of the asset. | ✅ | |
+| url | URL where the asset can be found and downloaded. | | |
+| kind_id | ID of the asset kind. Use this column to join with the `asset_kinds` on `asset_kinds.id`. | | |
+| created_at | Date and time when the asset was created in the table. | | |
+| updated_at | Date and time when the asset was updated for the last time in the table. | | |
+| size | Size of the asset in octets. | | ✅ |
+| mtime | Date and time when the asset was updated for the last time at the URL. | | ✅ |
 
 ## `dataset_rankings`
 
@@ -61,7 +73,7 @@ This is an intermediary table that represents the many-to-many relationship betw
 
 **Columns**
 
-## `datasets`
+## `datasets` 
 
 **Description**
 
@@ -83,4 +95,24 @@ This is an intermediary table that represents the many-to-many relationship betw
 
 **Description**
 
+A resource is contained in a dataset and holds its data itself. It can be of various formats such as CSV or Excel spreadsheet, XML file, PDF document, image file, linked data in RDF format or even a page that is elsewhere on the web. When a resource is a file to be rescued, it is also an asset.
+
 **Columns**
+
+| Name | Description | PK | Nullable |
+| ---- | ----------- | -- | -------- |
+| id | Auto-incremented identifier of the resource. | ✅ | |
+| dg_id | ID of the resource within [data.gov](https://data.gov/). | | |
+| dg_name | Name of the resource in [data.gov](https://data.gov/). | | |
+| dg_description | Description of the resource in [data.gov](https://data.gov/). | | |
+| dg_resource_locator_function | ADD DOCS FOR COLUMN. | | |
+| dg_resource_locator_protocol | ADD DOCS FOR COLUMN. | | |
+| dg_mimetype | ADD DOCS FOR COLUMN. | | |
+| dg_state | ADD DOCS FOR COLUMN. | | |
+| dg_created | Date and time when the resource was created in [data.gov](https://data.gov/). | | |
+| dg_metadata_modified | Date and time when the resource's metadata was modified for the last time in [data.gov](https://data.gov/). | | |
+| dg_url | URL provided in [data.gov](https://data.gov/) where the resource can be found. | | |
+| resource_type | Type of the resource that is the file extension if the resource is a file or a custom type if it is a web page. | | |
+| dataset_id | ID of the dataset in which the resource is included. Use this column to join with the `datasets` on `datasets.id`. | | |
+| created_at | Date and time when the resource was created in the table. | | |
+| updated_at | Date and time when the resource was updated for the last time in the table. | | |
