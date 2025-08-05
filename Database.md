@@ -65,31 +65,89 @@ An asset is a file we want to rescue, it is included in a [dataset](https://gith
 
 **Description**
 
+ADD DOCS
+
 **Columns**
+
+| Name | Description | PK | Nullable |
+| ---- | ----------- | -- | -------- |
+| id | ADD DOCS FOR COLUMN. | ✅ | |
+| name | ADD DOCS FOR COLUMN. | | |
+| comment | ADD DOCS FOR COLUMN. | | |
+| ranking_date | ADD DOCS FOR COLUMN. | | |
+| type | ADD DOCS FOR COLUMN. | | |
+| created_at | Date and time when the ... was created in the table. | | |
+| updated_at | Date and time when the ... was updated for the last time in the table. | | |
 
 ## `dataset_ranks`
 
 **Description**
 
+ADD DOCS
+
 **Columns**
+
+| Name | Description | PK | Nullable |
+| ---- | ----------- | -- | -------- |
+| id | ADD DOCS FOR COLUMN. | ✅ | |
+| dataset_id | ADD DOCS FOR COLUMN. | | |
+| ranking_id | ADD DOCS FOR COLUMN. | | |
+| rank | ADD DOCS FOR COLUMN. | | |
+| event_count | ADD DOCS FOR COLUMN. | | |
+| created_at | Date and time when the ... was created in the table. | | |
+| updated_at | Date and time when the ... was updated for the last time in the table. | | |
 
 ## `datasets` 
 
 **Description**
 
+ADD DOCS
+
 **Columns**
+
+| Name | Description | PK | Nullable |
+| ---- | ----------- | -- | -------- |
+| id | Auto-incremented identifier of the organization. | ✅ | |
+| dg_id | ADD DOCS FOR COLUMN. | | |
+| dg_name | ADD DOCS FOR COLUMN. | | |
+| dg_title | Description of the resource in [data.gov](https://data.gov/). | | |
+| dg_created | Date and time when the organization was created in [data.gov](https://data.gov/). | | |
+| created_at | Date and time when the organization was created in the table. | | |
+| updated_at | Date and time when the organization was updated for the last time in the table. | | |
 
 ## `datasets_json`
 
 **Description**
 
+ADD DOCS
+
 **Columns**
+
+| Name | Description | PK | Nullable |
+| ---- | ----------- | -- | -------- |
+| id | ADD DOCS FOR COLUMN. | ✅ | |
+| dataset_id | ADD DOCS FOR COLUMN. | | |
+| content | ADD DOCS FOR COLUMN. | | |
+| created_at | Date and time when the ... was created in the table. | | |
+| updated_at | Date and time when the ... was updated for the last time in the table. | | |
 
 ## `organizations`
 
 **Description**
 
+ADD DOCS
+
 **Columns**
+
+| Name | Description | PK | Nullable |
+| ---- | ----------- | -- | -------- |
+| id | Auto-incremented identifier of the organization. | ✅ | |
+| dg_id | ADD DOCS FOR COLUMN. | | |
+| dg_name | ADD DOCS FOR COLUMN. | | |
+| dg_title | Description of the resource in [data.gov](https://data.gov/). | | |
+| dg_created | Date and time when the organization was created in [data.gov](https://data.gov/). | | |
+| created_at | Date and time when the organization was created in the table. | | |
+| updated_at | Date and time when the organization was updated for the last time in the table. | | |
 
 ## `resources`
 
