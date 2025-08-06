@@ -67,13 +67,13 @@ ADD DOCS
 
 | Name | Description | PK | Nullable |
 | ---- | ----------- | -- | -------- |
-| id | ADD DOCS FOR COLUMN. | ✅ | |
-| name | ADD DOCS FOR COLUMN. | | |
-| comment | ADD DOCS FOR COLUMN. | | |
-| ranking_date | ADD DOCS FOR COLUMN. | | |
-| type | ADD DOCS FOR COLUMN. | | |
-| created_at | Date and time when the ... was created in the table. | | |
-| updated_at | Date and time when the ... was updated for the last time in the table. | | |
+| id | Auto-incremented identifier of the dataset's ranking. | ✅ | |
+| name | Name of the dataset's ranking. | | |
+| comment | Comment about the dataset's ranking. | | |
+| ranking_date | Date and time when the dataset's ranking was made. | | |
+| type | Type of the dataset's ranking. | | |
+| created_at | Date and time when the dataset's ranking was created in the table. | | |
+| updated_at | Date and time when the dataset's ranking was updated for the last time in the table. | | |
 
 ## `dataset_ranks`
 
@@ -85,13 +85,13 @@ ADD DOCS
 
 | Name | Description | PK | Nullable |
 | ---- | ----------- | -- | -------- |
-| id | ADD DOCS FOR COLUMN. | ✅ | |
-| dataset_id | ADD DOCS FOR COLUMN. | | |
-| ranking_id | ADD DOCS FOR COLUMN. | | |
-| rank | ADD DOCS FOR COLUMN. | | |
+| id | Auto-incremented identifier of the dataset's rank. | ✅ | |
+| dataset_id | ID of the dataset that was ranked. Use this column to join with the `datasets` on `datasets.id`. | | |
+| ranking_id | ID of the dataset's ranking that was made. Use this column to join with the `dataset_rankings` on `dataset_rankings.id`. | | |
+| rank | Rank of the dataset. | | |
 | event_count | ADD DOCS FOR COLUMN. | | |
-| created_at | Date and time when the ... was created in the table. | | |
-| updated_at | Date and time when the ... was updated for the last time in the table. | | |
+| created_at | Date and time when the dataset's rank was created in the table. | | |
+| updated_at | Date and time when the dataset's rank was updated for the last time in the table. | | |
 
 ## `datasets` 
 
@@ -121,17 +121,17 @@ A dataset is a parcel of data - for example, it could be the crime statistics fo
 
 **Description**
 
-ADD DOCS
+Raw data of [datasets](https://github.com/dataforgoodfr/offseason-shelter-for-science/wiki/Database#datasets) extracted from the CKAN API. It contains all the data related to the [organization](https://github.com/dataforgoodfr/offseason-shelter-for-science/wiki/Database#organizations) that owns the dataset and related to the dataset's [resources](https://github.com/dataforgoodfr/offseason-shelter-for-science/wiki/Database#resources). The tables `organizations`, `datasets` and `resources` are built from this table.
 
 **Columns**
 
 | Name | Description | PK | Nullable |
 | ---- | ----------- | -- | -------- |
-| id | ADD DOCS FOR COLUMN. | ✅ | |
-| dataset_id | ADD DOCS FOR COLUMN. | | |
-| content | ADD DOCS FOR COLUMN. | | |
-| created_at | Date and time when the ... was created in the table. | | |
-| updated_at | Date and time when the ... was updated for the last time in the table. | | |
+| id | Auto-incremented identifier of the dataset. | ✅ | |
+| dataset_id | It is a duplicate of `id`. This column should be removed. | | |
+| content | Dataset's data structured in a JSON format, dataset's metadata, resources' and organization's data can be found here. | | |
+| created_at | Date and time when the dataset was created in the table. | | |
+| updated_at | Date and time when the dataset was updated for the last time in the table. | | |
 
 ## `organizations`
 
