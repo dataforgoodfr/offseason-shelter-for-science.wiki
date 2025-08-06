@@ -61,7 +61,7 @@ An asset is a file we want to rescue, it is included in a [dataset](https://gith
 
 **Description**
 
-ADD DOCS
+Rankings of datasets. The detail of theses rankings can be found in `dataset_ranks`.
 
 **Columns**
 
@@ -79,7 +79,7 @@ ADD DOCS
 
 **Description**
 
-ADD DOCS
+Dataset ranking details. Name of associated rankings can be found in `dataset_rankings` table.
 
 **Columns**
 
