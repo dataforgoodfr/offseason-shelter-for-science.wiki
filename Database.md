@@ -1,3 +1,7 @@
+# UML extract of database (as of 25/05/21)
+
+<img width="1419" height="1499" alt="Database Schema - Offseason Shelter for Science" src="https://github.com/user-attachments/assets/75b49bf9-ecaa-45c3-9c8b-34cb22296f93" />
+
 # Data model
 
 For readability purpose, only the columns that define the entities can be found below in the model.
